@@ -1,0 +1,8 @@
+# Compiled binary
+urgent-reminder
+
+# Cron log
+athan-cron.log
+
+# macOS
+.DS_Store
